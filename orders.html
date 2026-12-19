@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Заказы — БизнесПанч</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&amp;family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="lunch.css">
+<link rel="stylesheet" href="print.css" media="print">
+</head>
+<body>
+
+  <header>
+    <h1><a href="index.html">Бизнес<span>Панч</span></a></h1>
+    <nav>
+      <a href="index.html">Главная</a>
+      <a href="lunch.html">Собрать ланч</a>
+      <a href="checkout.html">Оформить заказ</a>
+      <a href="orders.html" class="active">Заказы</a>
+      <a href="index.html#about">О компании</a>
+      <a href="feedback.html">Обратная связь</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="dish-section" id="orders">
+      <h2>Мои заказы</h2>
+      <p class="empty-order" id="orders-empty" hidden>Вы пока ничего не заказывали. Перейдите на страницу <a href="lunch.html">Собрать ланч</a>.</p>
+      <div class="table-wrap" id="orders-wrap" hidden>
+        <table>
+          <thead>
+            <tr>
+              <th>№</th>
+              <th>Дата оформления</th>
+              <th>Состав заказа</th>
+              <th>Стоимость</th>
+              <th>Время доставки</th>
+              <th>Действия</th>
+            </tr>
+          </thead>
+          <tbody id="orders-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+  </main>
+
+  <footer id="contacts">
+    <div>
+      <h2>Контакты</h2>
+      <p>ООО «БизнесПанч», г. Москва, ул. Пятницкая, д. 12</p>
+      <p>Ежедневно с 9:00 до 16:00, доставка по будням</p>
+    </div>
+    <div>
+      <h2>Связаться</h2>
+      <p><a href="tel:+74951234567">+7 (495) 123-45-67</a></p>
+      <p><a href="mailto:order@businesspunch.ru">order@businesspunch.ru</a></p>
+      <p><a href="feedback.html">Обратная связь</a></p>
+      <p><a href="login.html">Вход для сотрудников</a></p>
+    </div>
+    <p class="footer-copy">© 2026 БизнесПанч. Все права защищены.</p>
+  </footer>
+
+  <script src="common.js"></script>
+  <script src="dishes.js"></script>
+  <script src="orders.js"></script>
+</body>
+</html>

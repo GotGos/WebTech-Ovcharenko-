@@ -1,13 +1,4 @@
 (() => {
-  const ORDER_URL = 'https://httpbin.org/post';
-  const ID_FIELDS = {
-    soup: 'soup_id',
-    main: 'main_course_id',
-    salad: 'salad_id',
-    drink: 'drink_id',
-    dessert: 'dessert_id',
-  };
-
   const grid = document.getElementById('order-dishes');
   const emptyMessage = document.getElementById('order-empty');
   const form = document.getElementById('order-form');
@@ -104,15 +95,7 @@
 
     submitButton.disabled = true;
     try {
-      const response = await fetch(ORDER_URL, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(buildPayload()),
-      });
-      if (!response.ok) {
-        throw new Error(`Ошибка запроса ${response.status}`);
-      }
-      await response.json();
+      await api('/orders', 'POST', buildPayload());
 
       clearSelection();
       selected = { soup: null, main: null, salad: null, drink: null, dessert: null };
@@ -121,7 +104,7 @@
       showNotification('Заказ успешно оформлен');
     } catch (err) {
       console.error(err);
-      showNotification('Не удалось оформить заказ. Попробуйте ещё раз позже');
+      showNotification(err.message || 'Не удалось оформить заказ. Попробуйте ещё раз позже');
     } finally {
       submitButton.disabled = false;
     }

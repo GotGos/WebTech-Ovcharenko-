@@ -121,3 +121,49 @@ function showNotification(text) {
   overlay.append(box);
   document.body.append(overlay);
 }
+
+const ORDERS_KEY = 'lunchOrders';
+const ORDERS_LIMIT = 10;
+const ID_FIELDS = {
+  soup: 'soup_id',
+  main: 'main_course_id',
+  salad: 'salad_id',
+  drink: 'drink_id',
+  dessert: 'dessert_id',
+};
+
+function readOrders() {
+  try {
+    const data = JSON.parse(localStorage.getItem(ORDERS_KEY));
+    return Array.isArray(data) ? data : [];
+  } catch (err) {
+    return [];
+  }
+}
+
+async function api(path, method = 'GET', body) {
+  const orders = readOrders();
+  const match = path.match(/^\/orders(?:\/(\d+))?$/);
+  const id = match && match[1] ? Number(match[1]) : null;
+  const now = new Date().toISOString();
+
+  if (method === 'GET' && id === null) return orders;
+
+  if (method === 'POST') {
+    if (orders.length >= ORDERS_LIMIT) {
+      throw new Error(`Нельзя хранить больше ${ORDERS_LIMIT} заказов. Удалите ненужные`);
+    }
+    const order = { ...body, id: Math.max(0, ...orders.map((o) => o.id)) + 1, created_at: now, updated_at: now };
+    localStorage.setItem(ORDERS_KEY, JSON.stringify([...orders, order]));
+    return order;
+  }
+
+  const index = orders.findIndex((order) => order.id === id);
+  if (index === -1) throw new Error('Заказ не найден');
+
+  const order = orders[index];
+  if (method === 'PUT') orders[index] = { ...order, ...body, updated_at: now };
+  if (method === 'DELETE') orders.splice(index, 1);
+  if (method !== 'GET') localStorage.setItem(ORDERS_KEY, JSON.stringify(orders));
+  return method === 'PUT' ? orders[index] : order;
+}
