@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>БизнесПанч — бизнес-ланчи с доставкой в офис</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&amp;family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="landing.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand brand" href="landing.html">Бизнес<span>Панч</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Открыть меню">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="#advantages">Преимущества</a></li>
+          <li class="nav-item"><a class="nav-link" href="#steps">Как это работает</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacts">Контакты</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+          <li class="nav-item ms-lg-2 mt-2 mt-lg-0"><a class="btn btn-accent btn-sm px-3" href="lunch.html">Собрать ланч</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero text-white">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6 order-2 order-lg-1">
+          <h1 class="display-4 fw-bold mb-4">Горячий обед на вашем рабочем столе за 40 минут</h1>
+          <p class="lead hero-lead mb-4">БизнесПанч готовит и доставляет бизнес-ланчи по офисам Москвы. Выберите суп, горячее, салат и напиток — остальное мы возьмём на себя.</p>
+          <div class="d-flex flex-column flex-sm-row gap-3">
+            <a class="btn btn-accent btn-lg px-4" href="lunch.html">Собрать ланч</a>
+            <a class="btn btn-outline-light btn-lg px-4" href="#advantages">Почему мы</a>
+          </div>
+        </div>
+        <div class="col-lg-6 order-1 order-lg-2">
+          <div class="hero-figure">
+            <img class="img-fluid hero-img" src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=900&amp;h=760&amp;fit=crop" alt="Бизнес-ланч на подносе: суп, горячее блюдо и салат" width="900" height="760">
+            <div class="hero-badge">
+              <span class="hero-badge-num">40</span>
+              <span class="hero-badge-text">минут от заказа до двери</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="py-5 py-lg-6 section-pad" id="advantages">
+      <div class="container">
+        <div class="row mb-5">
+          <div class="col-lg-7">
+            <h2 class="section-title">Почему заказывают у нас</h2>
+            <p class="text-secondary fs-5 mb-0">Мы сделали так, чтобы обед в офисе не отнимал время ни у вас, ни у коллег.</p>
+          </div>
+        </div>
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+          <div class="col">
+            <div class="feature h-100">
+              <h3 class="feature-title">Доставка за 40 минут</h3>
+              <p class="mb-0">Собственная курьерская служба покрывает центр и большую часть Москвы в пределах ТТК.</p>
+            </div>
+          </div>
+          <div class="col">
+            <div class="feature h-100">
+              <h3 class="feature-title">Готовим в день заказа</h3>
+              <p class="mb-0">Все блюда собственного производства, без заморозки и разогрева.</p>
+            </div>
+          </div>
+          <div class="col">
+            <div class="feature h-100">
+              <h3 class="feature-title">Гибкое меню</h3>
+              <p class="mb-0">Более 40 блюд на выбор, включая вегетарианские и постные варианты каждый день.</p>
+            </div>
+          </div>
+          <div class="col">
+            <div class="feature h-100">
+              <h3 class="feature-title">Оплата для компаний</h3>
+              <p class="mb-0">Работаем по счёту с юрлицами и оформляем регулярные заказы на отдел или всю компанию.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5 section-pad bg-sand" id="steps">
+      <div class="container">
+        <h2 class="section-title mb-5">Как это работает</h2>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="step">
+              <span class="step-num">1</span>
+              <h3 class="h5 fw-semibold">Соберите ланч</h3>
+              <p class="mb-0">Выберите блюда из меню: суп, главное, салат, напиток и десерт.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="step">
+              <span class="step-num">2</span>
+              <h3 class="h5 fw-semibold">Оформите заказ</h3>
+              <p class="mb-0">Укажите адрес и время — сразу или к конкретному часу с 9:00 до 16:00.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="step">
+              <span class="step-num">3</span>
+              <h3 class="h5 fw-semibold">Обедайте</h3>
+              <p class="mb-0">Курьер привезёт горячий обед прямо к рабочему месту.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta text-center text-lg-start" id="cta">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-8">
+            <h2 class="cta-title mb-2">Пора обедать — выберите блюда</h2>
+            <p class="mb-0 fs-5">Соберите ланч за пару минут и оформите заказ онлайн.</p>
+          </div>
+          <div class="col-lg-4 text-lg-end">
+            <a class="btn btn-dark btn-lg px-5" href="lunch.html">Собрать ланч</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5 section-pad" id="contacts">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-7">
+            <h2 class="section-title mb-2">Напишите нам</h2>
+            <p class="text-secondary mb-4">Вопрос по заказу или идея для меню? Ответим в течение рабочего дня.</p>
+
+            <form class="needs-validation" id="contact-form" action="https://httpbin.org/post" method="POST" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label" for="fio">Имя</label>
+                  <input type="text" class="form-control form-control-lg" id="fio" name="fio" placeholder="Мария Иванова" required>
+                  <div class="invalid-feedback">Укажите имя</div>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="email">Email</label>
+                  <input type="email" class="form-control form-control-lg" id="email" name="email" placeholder="mail@example.ru" required>
+                  <div class="invalid-feedback">Введите корректный email</div>
+                </div>
+                <div class="col-12">
+                  <label class="form-label" for="type">Тема обращения</label>
+                  <select class="form-select form-select-lg" id="type" name="type">
+                    <option value="question">Вопрос</option>
+                    <option value="suggestion">Предложение</option>
+                    <option value="complaint">Жалоба</option>
+                    <option value="corporate">Заказ для компании</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label class="form-label" for="message">Сообщение</label>
+                  <textarea class="form-control form-control-lg" id="message" name="message" rows="5" placeholder="Опишите ситуацию подробнее" required></textarea>
+                  <div class="invalid-feedback">Напишите сообщение</div>
+                </div>
+                <div class="col-12">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="consent" name="consent" required>
+                    <label class="form-check-label" for="consent">Даю согласие на обработку персональных данных</label>
+                    <div class="invalid-feedback">Необходимо согласие</div>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <button type="submit" class="btn btn-accent btn-lg px-5 w-100 w-sm-auto">Отправить сообщение</button>
+                </div>
+              </div>
+            </form>
+          </div>
+
+          <div class="col-lg-5">
+            <div class="contact-panel h-100">
+              <h3 class="h4 mb-4">Контакты</h3>
+              <dl class="mb-0">
+                <dt>Телефон</dt>
+                <dd><a href="tel:+74951234567">+7 (495) 123-45-67</a></dd>
+                <dt>Email</dt>
+                <dd><a href="mailto:order@businesspunch.ru">order@businesspunch.ru</a></dd>
+                <dt>Адрес</dt>
+                <dd>г. Москва, ул. Пятницкая, д. 12</dd>
+                <dt>Часы работы</dt>
+                <dd class="mb-0">Ежедневно с 9:00 до 16:00, доставка по будням</dd>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="bg-black text-white py-4">
+    <div class="container">
+      <div class="row align-items-center gy-2">
+        <div class="col-md-6 text-center text-md-start">
+          <span class="footer-text">© 2026 БизнесПанч. Все права защищены.</span>
+        </div>
+        <div class="col-md-6 text-center text-md-end">
+          <a class="footer-link me-3" href="lunch.html">Собрать ланч</a>
+          <a class="footer-link" href="login.html">Вход для сотрудников</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="landing.js"></script>
+</body>
+</html>
